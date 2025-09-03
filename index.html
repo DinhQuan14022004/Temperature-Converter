@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="script.js" defer></script>
+</head>
+<div class="container">
+    <h2>Temperature Converter</h2>
+    <p>Enter the temperature,select units and sumit</p>
+    <div id="form">
+        <input id="input" type="number" step="0.01" value="0.00">
+        <select name="fromUnit" id="fromUnit">
+            <option value="" selected hidden>From Unit</option>
+            <option value="Fahrenheit">Fahrenheit</option>
+            <option value="Celseus">Celseus</option>
+            <option value="Kelvin">Kelvin</option>
+        </select>
+        <select name="toUnit" id="toUnit">
+            <option value="" selected hidden>To Unit</option>
+            <option value="Fahrenheit">Fahrenheit</option>
+            <option value="Celseus">Celseus</option>
+            <option value="Kelvin">Kelvin</option>
+        </select>
+        <button id="convert" disabled>Convert</button>
+    </div>
+    <div id="text">
+
+    </div>
+</div>
+
+<body>
+
+</body>
+
+</html>

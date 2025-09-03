@@ -1,0 +1,26 @@
+#input{
+    width: 80px;
+    border: solid;
+    border-radius: 5px;
+    height: 30px;
+    margin: 10px;
+}
+#fromUnit,
+#toUnit,
+#convert{
+    width: 120px;
+    border: solid;
+    border-radius: 5px;
+    height: 37px;
+    margin-right: 10px;
+
+}
+#convert{
+    cursor: pointer;
+    color: white;
+    background-color: black;
+    border: none;
+}
+#convert:disabled{
+    opacity: 0.5;
+}
